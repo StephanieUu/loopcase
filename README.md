@@ -1,4 +1,4 @@
-# LoopCase V2 — Circular packaging strategy
+# LoopCase — Circular packaging strategy
 Independent, AI-assisted portfolio concept study inspired by the public historical Relooped 2026 Challenge 01. Not an official contest submission, company-sponsored study, deployed product or validated pilot.
 
 ## Run
